@@ -1,0 +1,21 @@
+.petals-container {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.petal {
+  position: absolute;
+  top: -30px;
+  border-radius: 50% 0 50% 0;
+  background: radial-gradient(circle at 30% 30%, #7dd8cc, #2d8c7e, #1a5c52);
+  animation: floatPetal linear infinite, fallDown linear infinite;
+  box-shadow: 0 0 6px rgba(45,140,126,0.4);
+}
+
+@keyframes fallDown {
+  from { top: -40px; transform: translateX(0) rotate(0deg); }
+  to   { top: 110vh; transform: translateX(60px) rotate(720deg); }
+}
