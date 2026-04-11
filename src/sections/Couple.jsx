@@ -11,7 +11,7 @@ export default function Couple() {
       <div className="couple-inner">
         <div className="couple-name-block left-name">
           <div className="couple-photo-frame">
-            <img src="/p3.jpeg" alt="Adeife" className="couple-photo" />
+            <img src="/bride.jpeg" alt="Adeife" className="couple-photo" />
           </div>
           <p className="couple-label">Bride</p>
           <h2 className="couple-name bride-name">Adeife</h2>
@@ -21,7 +21,7 @@ export default function Couple() {
         <div className="couple-center">
           <div className="ring-outer">
             <div className="ring-inner">
-              <span className="ring-symbol">💍</span>
+              {/* <span className="ring-symbol">💍</span> */}
             </div>
           </div>
           <div className="couple-ampersand">&amp;</div>
@@ -29,7 +29,7 @@ export default function Couple() {
 
         <div className="couple-name-block right-name">
           <div className="couple-photo-frame">
-            <img src="/p1.jpeg" alt="Taiwo" className="couple-photo" />
+            <img src="/groom.jpeg" alt="Taiwo" className="couple-photo" />
           </div>
           <p className="couple-label">Groom</p>
           <h2 className="couple-name groom-name">Taiwo</h2>

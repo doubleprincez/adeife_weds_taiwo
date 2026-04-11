@@ -42,7 +42,7 @@ export default function RSVP() {
           <span className="footer-name">Taiwo</span>
         </div>
         <p className="footer-date">May 30, 2026</p>
-        <p className="footer-tag">#AdeifeMeetsTaiwo2026</p>
+        <p className="footer-tag">#A&T  affairs’26</p>
       </div>
     </section>
   )

@@ -48,7 +48,7 @@
   z-index: 2;
   text-align: center;
   padding: 3rem 4rem;
-  max-width: 680px;
+  max-width: min(680px, 90vw);
   width: 90%;
   animation: fadeInUp 1.2s ease both;
 }

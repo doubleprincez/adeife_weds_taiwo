@@ -49,7 +49,7 @@ export default function SharePhotos() {
           </div>
         </div>
 
-        <p className="share-tag">#AdeifeMeetsTaiwo2026</p>
+        <p className="share-tag">#A&T  affairs’26</p>
       </div>
     </section>
   )

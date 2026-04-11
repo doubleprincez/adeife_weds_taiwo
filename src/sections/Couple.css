@@ -1,5 +1,5 @@
 .couple {
-  padding: 6rem 1rem;
+  padding: 6rem clamp(1rem, 5vw, 6rem);
   position: relative;
   z-index: 1;
   background: linear-gradient(180deg, #0a1a17 0%, #0d2420 100%);
@@ -15,7 +15,7 @@
   justify-content: center;
   gap: 2rem;
   flex-wrap: wrap;
-  max-width: 900px;
+  max-width: 1100px;
   margin: 0 auto 3rem;
 }
 
