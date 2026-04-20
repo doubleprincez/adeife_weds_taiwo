@@ -3,7 +3,7 @@ import { QRCodeSVG } from 'qrcode.react'
 import useReveal from '../hooks/useReveal'
 import './SharePhotos.css'
 
-const ALBUM_URL = 'https://photos.app.goo.gl/km5Y4Wi3sw2TYKpN9'
+const ALBUM_URL = 'https://drive.google.com/drive/folders/1W-zr43175SLuabJu53M2Pm8WRlTi76Tp'
 
 export default function SharePhotos() {
   const ref = useRef()
