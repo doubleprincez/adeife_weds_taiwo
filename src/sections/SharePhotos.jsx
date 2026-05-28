@@ -1,22 +1,23 @@
-import { useRef } from 'react'
-import { QRCodeSVG } from 'qrcode.react'
-import useReveal from '../hooks/useReveal'
-import './SharePhotos.css'
+import { useRef } from "react";
+import { QRCodeSVG } from "qrcode.react";
+import useReveal from "../hooks/useReveal";
+import "./SharePhotos.css";
 
-const ALBUM_URL = 'https://drive.google.com/drive/folders/1W-zr43175SLuabJu53M2Pm8WRlTi76Tp'
+const ALBUM_URL = "https://photos.app.goo.gl/AtzNR3Pj14P7rt268";
 
 export default function SharePhotos() {
-  const ref = useRef()
-  const visible = useReveal(ref)
+  const ref = useRef();
+  const visible = useReveal(ref);
 
   return (
-    <section className={`share-photos ${visible ? 'revealed' : ''}`} ref={ref}>
+    <section className={`share-photos ${visible ? "revealed" : ""}`} ref={ref}>
       <div className="share-bg" />
       <div className="share-content">
         <p className="section-label">You were there too!</p>
         <h2 className="share-title">Share Your Moments</h2>
         <p className="share-desc">
-          Captured a beautiful moment on our special day?<br />
+          Captured a beautiful moment on our special day?
+          <br />
           We'd love to see it — add your photos to our shared album.
         </p>
 
@@ -49,8 +50,8 @@ export default function SharePhotos() {
           </div>
         </div>
 
-        <p className="share-tag">#A&T  affairs’26</p>
+        <p className="share-tag">#A&T affairs’26</p>
       </div>
     </section>
-  )
+  );
 }
